@@ -33,7 +33,7 @@ model = load_model()
 
 st.title("Financial distress risk estimator")
 st.write(
-    "Estimates the chance that someone will be **90+ days late on a payment "
+    "Estimates the chance that someone will be **90+ days late on a payment(Credit card, Mortgage, Student Loan, etc) "
     "within the next 2 years**, using a random forest trained on Kaggle's "
     "*Give Me Some Credit* data."
 )
